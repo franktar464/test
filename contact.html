@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contact Manor & Schuster - Schedule a confidential legal consultation with our senior partners at our Madison Avenue headquarters in New York.">
+  <title>Contact & Consultations | Manor & Schuster</title>
+  
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- SHARED FIXED NAVBAR -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="logo" aria-label="Manor and Schuster Law Firm Home">
+        <svg class="logo-monogram" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="47" stroke="#B89968" stroke-width="2.5"/>
+          <circle cx="50" cy="50" r="42" stroke="#B89968" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+          <path d="M26 68V32L40 54L54 32V68" stroke="#F5F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M74 38C70 32 54 33 54 44C54 55 74 53 74 63C74 74 56 74 48 68" stroke="#B89968" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="50" cy="50" r="2.5" fill="#B89968"/>
+        </svg>
+        <div class="logo-text-group">
+          <span class="logo-title">Manor & Schuster</span>
+          <span class="logo-tagline">Attorneys at Law</span>
+        </div>
+      </a>
+
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="practice-areas.html" class="nav-link">Practice Areas</a>
+        <a href="contact.html" class="nav-link active">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-gold btn-sm nav-cta">
+          <span>Consultation</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION OVERLAY -->
+  <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link">Home</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+      <li><a href="practice-areas.html" class="mobile-nav-link">Practice Areas</a></li>
+      <li><a href="contact.html" class="mobile-nav-link active">Contact</a></li>
+    </ul>
+    <div class="mobile-contact-info">
+      <p>540 Madison Avenue, 28th Fl, New York, NY 10022</p>
+      <a href="tel:+12125550190">+1 (212) 555-0190</a>
+      <div style="margin-top: 1.5rem;">
+        <a href="contact.html" class="btn btn-gold btn-sm">Schedule Consultation</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- SUB-HERO BANNER -->
+    <section class="page-hero">
+      <div class="page-hero-bg" style="background-image: url('law200.jpg');"></div>
+      <div class="page-hero-overlay"></div>
+      <div class="container page-hero-content reveal">
+        <span class="eyebrow eyebrow-light">Direct Engagement</span>
+        <h1>Initiate a Confidential Consultation</h1>
+        <p class="page-hero-lead">
+          Connect with Manor & Schuster to discuss high-stakes litigation, strategic transactions, corporate advisory, or private wealth matters.
+        </p>
+      </div>
+    </section>
+
+    <!-- TWO-COLUMN CONTACT SECTION -->
+    <section class="section section-cream" id="contact-main">
+      <div class="container">
+        <div class="contact-layout">
+          
+          <!-- LEFT COLUMN: FLOATING LABELS FORM & JS SUCCESS STATE -->
+          <div class="contact-form-card reveal">
+            
+            <!-- FORM STATE -->
+            <form id="consultation-form" novalidate>
+              <span class="eyebrow">Case Inquiries</span>
+              <h2 style="font-size: 2rem; margin-bottom: 0.5rem;">Submit an Inquiry</h2>
+              <div class="divider-gold"></div>
+              <p style="color: var(--text-muted); font-size: 0.95rem; margin-bottom: 2.2rem;">
+                All communications submitted through this form are treated with utmost discretion. Please do not submit sensitive trade secret material until an attorney-client relationship is formally established.
+              </p>
+
+              <!-- Full Name Field -->
+              <div class="form-group">
+                <input type="text" id="fullname" name="fullname" class="form-control" placeholder=" " required autocomplete="name">
+                <label for="fullname" class="floating-label">Full Name *</label>
+                <div class="form-line-gold"></div>
+                <span class="form-error-msg">Please enter your full name.</span>
+              </div>
+
+              <!-- Email Field -->
+              <div class="form-group">
+                <input type="email" id="email" name="email" class="form-control" placeholder=" " required autocomplete="email">
+                <label for="email" class="floating-label">Corporate or Personal Email *</label>
+                <div class="form-line-gold"></div>
+                <span class="form-error-msg">Please provide a valid email address.</span>
+              </div>
+
+              <!-- Phone Field -->
+              <div class="form-group">
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder=" " required autocomplete="tel">
+                <label for="phone" class="floating-label">Direct Telephone Number *</label>
+                <div class="form-line-gold"></div>
+                <span class="form-error-msg">Please enter a valid telephone number.</span>
+              </div>
+
+              <!-- Practice Area Dropdown -->
+              <div class="form-group has-value">
+                <select id="practice-area" name="practice-area" class="form-control form-select" required>
+                  <option value="" disabled selected hidden></option>
+                  <option value="corporate">Corporate Governance, M&A & Private Equity</option>
+                  <option value="litigation">Complex Commercial & Appellate Litigation</option>
+                  <option value="realestate">Commercial Real Estate & Land Use</option>
+                  <option value="wealth">Private Wealth Preservation & Family Offices</option>
+                  <option value="whitecollar">Regulatory Compliance & White-Collar Defense</option>
+                  <option value="ip">Intellectual Property & Trade Secrets</option>
+                  <option value="other">Other High-Stakes Matter</option>
+                </select>
+                <label for="practice-area" class="floating-label">Primary Practice Discipline *</label>
+                <div class="form-line-gold"></div>
+                <span class="form-error-msg">Please select an area of practice.</span>
+              </div>
+
+              <!-- Message Field -->
+              <div class="form-group">
+                <textarea id="message" name="message" class="form-control" placeholder=" " required rows="4"></textarea>
+                <label for="message" class="floating-label">Brief Overview of Your Legal Matter *</label>
+                <div class="form-line-gold"></div>
+                <span class="form-error-msg">Please provide a brief overview of your inquiry.</span>
+              </div>
+
+              <p class="form-disclaimer">
+                By submitting this form, you acknowledge that transmission of information does not create an attorney-client relationship. Our conflicts committee conducts reviews before formal engagement.
+              </p>
+
+              <button type="submit" class="btn btn-gold" style="width: 100%;">
+                <span>Submit Consultation Request</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </button>
+            </form>
+
+            <!-- JS CONFIRMATION / SUCCESS STATE SWAP -->
+            <div id="form-success-message" class="contact-success-state">
+              <div class="success-icon-wrapper">
+                <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+              </div>
+              <span class="eyebrow">Transmission Received</span>
+              <h3>Inquiry Successfully Delivered</h3>
+              <div class="divider-gold center"></div>
+              <p>
+                Thank you. Your consultation request has been forwarded to our managing partners and conflicts committee. A senior legal counsel will review your briefing and contact you within one business day.
+              </p>
+              <button type="button" id="form-reset-btn" class="btn btn-outline-gold btn-sm">
+                <span>Submit Another Inquiry</span>
+              </button>
+            </div>
+
+          </div>
+
+          <!-- RIGHT COLUMN: OFFICE INFO & LUXURY MAP -->
+          <div class="office-info-wrapper reveal reveal-delay-1">
+            <div class="office-info-card">
+              <div>
+                <span class="eyebrow eyebrow-light">Firm Headquarters</span>
+                <h3>Manor & Schuster LLP</h3>
+                <div class="divider-gold"></div>
+                <p style="color: #A3ADC0; font-size: 0.95rem;">
+                  Located in Midtown Manhattan, our offices offer world-class conference facilities and absolute privacy for client consultations.
+                </p>
+              </div>
+
+              <!-- Address -->
+              <div class="info-item">
+                <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <div class="info-text">
+                  <h4>Office Address</h4>
+                  <p>540 Madison Avenue, 28th Floor<br>New York, NY 10022<br>United States</p>
+                </div>
+              </div>
+
+              <!-- Direct Lines -->
+              <div class="info-item">
+                <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <div class="info-text">
+                  <h4>Direct Telephony</h4>
+                  <p><a href="tel:+12125550190">+1 (212) 555-0190 (Main Switchboard)</a></p>
+                  <p><a href="tel:+12125550199">+1 (212) 555-0199 (Confidential Fax)</a></p>
+                </div>
+              </div>
+
+              <!-- Secure Email -->
+              <div class="info-item">
+                <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <div class="info-text">
+                  <h4>Secure Electronic Mail</h4>
+                  <p><a href="mailto:counsel@manorschuster.com">counsel@manorschuster.com</a></p>
+                  <p><a href="mailto:managingpartner@manorschuster.com">managingpartner@manorschuster.com</a></p>
+                </div>
+              </div>
+
+              <!-- Hours & Notice -->
+              <div class="info-item">
+                <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                <div class="info-text">
+                  <h4>Operating Hours</h4>
+                  <p>Monday – Friday: 8:00 AM – 7:00 PM EST</p>
+                  <p style="color: var(--gold-light); font-size: 0.85rem; margin-top: 0.2rem;">24/7 Emergency Counsel Available for Existing Retainers</p>
+                </div>
+              </div>
+
+              <!-- Luxury Map Card -->
+              <div class="map-container">
+                <img src="law 2.jfif" alt="Map area around 540 Madison Avenue, New York" class="map-placeholder-bg">
+                <div class="map-overlay-badge">
+                  <h5>540 Madison Ave, 28th Fl</h5>
+                  <p>Manhattan • New York City</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <svg class="logo-monogram" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="47" stroke="#B89968" stroke-width="2.5"/>
+              <circle cx="50" cy="50" r="42" stroke="#B89968" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+              <path d="M26 68V32L40 54L54 32V68" stroke="#F5F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M74 38C70 32 54 33 54 44C54 55 74 53 74 63C74 74 56 74 48 68" stroke="#B89968" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="50" cy="50" r="2.5" fill="#B89968"/>
+            </svg>
+            <div class="logo-text-group">
+              <span class="logo-title">Manor & Schuster</span>
+              <span class="logo-tagline">Attorneys at Law</span>
+            </div>
+          </a>
+          <p class="footer-desc">
+            Bespoke counsel, unyielding integrity, and distinguished representation for corporate entities, financial institutions, and family offices worldwide.
+          </p>
+          <div class="footer-social-row">
+            <a href="#" class="footer-social-btn" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45c-.88 0-1.6.72-1.6 1.6s.72 1.6 1.6 1.6 1.6-.72 1.6-1.6-.72-1.6-1.6-1.6z"/></svg>
+            </a>
+            <a href="#" class="footer-social-btn" aria-label="Twitter / X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Overview</a></li>
+            <li><a href="about.html">Firm History & Leadership</a></li>
+            <li><a href="practice-areas.html">Practice Disciplines</a></li>
+            <li><a href="contact.html">Office Locations & Contact</a></li>
+            <li><a href="contact.html">Schedule Consultation</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Practice Areas</h4>
+          <ul class="footer-links">
+            <li><a href="practice-areas.html">Corporate Governance & M&A</a></li>
+            <li><a href="practice-areas.html">Complex Commercial Litigation</a></li>
+            <li><a href="practice-areas.html">Commercial Real Estate</a></li>
+            <li><a href="practice-areas.html">Private Wealth Preservation</a></li>
+            <li><a href="practice-areas.html">White-Collar & Investigations</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h4 class="footer-col-title">Headquarters</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>540 Madison Avenue, 28th Fl<br>New York, NY 10022</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+1 (212) 555-0190</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>counsel@manorschuster.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+          <p>© 2026 Manor & Schuster LLP. All Rights Reserved. Attorney Advertising.</p>
+          <p>Prior results do not guarantee a similar outcome. Content is for informational purposes only and does not constitute formal legal counsel.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>

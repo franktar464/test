@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Manor & Schuster - Distinguished legal counsel built on trust, extensive courtroom experience, and bespoke advocacy. Serving corporate, litigation, real estate, and private wealth clients.">
+  <title>Manor & Schuster | Legal Counsel Built on Trust</title>
+  
+  <!-- Typography -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&display=swap" rel="stylesheet">
+  
+  <!-- Styles -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- SHARED FIXED NAVBAR -->
+  <header class="site-header" id="site-header">
+    <div class="container nav-container">
+      <!-- Logo -->
+      <a href="index.html" class="logo" aria-label="Manor and Schuster Law Firm Home">
+        <svg class="logo-monogram" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <circle cx="50" cy="50" r="47" stroke="#B89968" stroke-width="2.5"/>
+          <circle cx="50" cy="50" r="42" stroke="#B89968" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+          <path d="M26 68V32L40 54L54 32V68" stroke="#F5F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M74 38C70 32 54 33 54 44C54 55 74 53 74 63C74 74 56 74 48 68" stroke="#B89968" stroke-width="3" stroke-linecap="round"/>
+          <circle cx="50" cy="50" r="2.5" fill="#B89968"/>
+        </svg>
+        <div class="logo-text-group">
+          <span class="logo-title">Manor & Schuster</span>
+          <span class="logo-tagline">Attorneys at Law</span>
+        </div>
+      </a>
+
+      <!-- Desktop Navigation -->
+      <nav class="nav-menu" aria-label="Primary Navigation">
+        <a href="index.html" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="practice-areas.html" class="nav-link">Practice Areas</a>
+        <a href="contact.html" class="nav-link">Contact</a>
+      </nav>
+
+      <!-- Desktop CTA -->
+      <div class="nav-actions">
+        <a href="contact.html" class="btn btn-gold btn-sm nav-cta">
+          <span>Consultation</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+        </a>
+
+        <!-- Mobile Hamburger Button -->
+        <button class="hamburger" id="hamburger-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+          <span class="hamburger-line"></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE NAVIGATION OVERLAY -->
+  <div class="mobile-overlay" id="mobile-overlay" aria-hidden="true">
+    <ul class="mobile-nav-list">
+      <li><a href="index.html" class="mobile-nav-link active">Home</a></li>
+      <li><a href="about.html" class="mobile-nav-link">About Us</a></li>
+      <li><a href="practice-areas.html" class="mobile-nav-link">Practice Areas</a></li>
+      <li><a href="contact.html" class="mobile-nav-link">Contact</a></li>
+    </ul>
+    <div class="mobile-contact-info">
+      <p>540 Madison Avenue, 28th Fl, New York, NY 10022</p>
+      <a href="tel:+12125550190">+1 (212) 555-0190</a>
+      <div style="margin-top: 1.5rem;">
+        <a href="contact.html" class="btn btn-gold btn-sm">Schedule Consultation</a>
+      </div>
+    </div>
+  </div>
+
+  <main>
+    <!-- 1. HERO SECTION -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" style="background-image: url('law200.jpg');"></div>
+      <div class="hero-overlay"></div>
+      <div class="container hero-content reveal">
+        <span class="eyebrow eyebrow-light">Distinguished Legal Representation</span>
+        <h1 class="hero-headline">Legal Counsel Built on Trust.</h1>
+        <p class="hero-lead">
+          For over four decades, Manor & Schuster has championed complex commercial matters, safeguarded institutional assets, and navigated high-stakes litigation with uncompromising rigor and strategic poise.
+        </p>
+        <div class="hero-actions">
+          <a href="contact.html" class="btn btn-gold">
+            <span>Schedule a Consultation</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+          <a href="about.html" class="btn btn-outline-light">
+            <span>Explore Firm Legacy</span>
+          </a>
+        </div>
+
+        <!-- Credential Badges -->
+        <div class="hero-badges">
+          <div class="hero-badge-item">
+            <span class="hero-badge-num">40+</span>
+            <span class="hero-badge-label">Years of Precedent</span>
+          </div>
+          <div class="hero-badge-item">
+            <span class="hero-badge-num">$4.8B+</span>
+            <span class="hero-badge-label">Transaction Value</span>
+          </div>
+          <div class="hero-badge-item">
+            <span class="hero-badge-num">98%</span>
+            <span class="hero-badge-label">Case Resolution Success</span>
+          </div>
+          <div class="hero-badge-item">
+            <span class="hero-badge-num">Tier 1</span>
+            <span class="hero-badge-label">National Chambers Ranking</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. QUOTE SECTION -->
+    <section class="section section-dark quote-section">
+      <div class="container">
+        <div class="quote-box reveal">
+          <svg class="quote-icon" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M14.017 21v-7.391c0-5.704 3.731-9.57 8.983-10.609l.995 2.151c-2.432.917-3.995 3.638-3.995 5.849h4v10h-9.983zm-14.017 0v-7.391c0-5.704 3.748-9.57 9-10.609l.996 2.151c-2.433.917-3.996 3.638-3.996 5.849h3.983v10h-9.983z"/>
+          </svg>
+          <blockquote class="quote-text">
+            “The life of the law has not been logic, it has been experience.”
+          </blockquote>
+          <div class="divider-gold center"></div>
+          <p class="quote-author">Oliver Wendell Holmes Jr.</p>
+          <p class="quote-title">Associate Justice of the Supreme Court of the United States</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. "YOUR INTERESTS. OUR PRIORITY." SECTION -->
+    <section class="section section-cream" id="interests-priority">
+      <div class="container">
+        <div class="feature-grid">
+          <!-- Image Left -->
+          <div class="feature-image-wrapper reveal">
+            <div class="feature-image-decor"></div>
+            <div class="feature-image-frame">
+              <img src="law.jpg" alt="Manor & Schuster attorneys collaborating in conference library" class="feature-image" loading="lazy">
+            </div>
+          </div>
+
+          <!-- Text Right -->
+          <div class="feature-content reveal reveal-delay-1">
+            <span class="eyebrow">Strategic Advocacy</span>
+            <h2>Your Interests. Our Priority.</h2>
+            <div class="divider-gold"></div>
+            <p class="lead-text">
+              In an intricate and shifting legal landscape, enterprise leadership and private stakeholders require more than routine legal analysis—they demand decisive, bespoke counsel that anticipates friction before it manifests.
+            </p>
+            <p>
+              At Manor & Schuster, every engagement is anchored by senior partner oversight. We deliberately structure our practice to preserve client intimacy, ensuring that the attorneys crafting your overarching strategy are the seasoned litigators and dealmakers standing beside you in negotiations and courtroom trials.
+            </p>
+            
+            <div class="feature-list">
+              <div class="feature-list-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                <div>
+                  <strong>Direct Senior Counsel:</strong> Zero bureaucratic layers. You collaborate directly with leading authorities in their respective disciplines.
+                </div>
+              </div>
+              <div class="feature-list-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                <div>
+                  <strong>Bespoke Risk Architecture:</strong> Precision planning designed to protect shareholder value and institutional reputation.
+                </div>
+              </div>
+              <div class="feature-list-item">
+                <svg class="feature-check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>
+                <div>
+                  <strong>Trial-Ready Tenacity:</strong> Every transaction and dispute is prepared with the rigorous discipline of appellate-tested standards.
+                </div>
+              </div>
+            </div>
+
+            <div style="margin-top: 2rem;">
+              <a href="practice-areas.html" class="text-link">
+                <span>Learn More About Our Capabilities</span>
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ATTORNEY SPOTLIGHT -->
+    <section class="section section-dark" id="attorney-spotlight">
+      <div class="container">
+        <div class="spotlight-wrapper">
+          <!-- Portrait Image Left -->
+          <div class="spotlight-portrait-card reveal">
+            <img src="law 3.jfif" alt="Arthur V. Manor, Founding Senior Partner" class="spotlight-portrait-img" loading="lazy">
+            <div class="spotlight-badge">
+              <h3 class="spotlight-badge-name">Arthur V. Manor</h3>
+              <span class="spotlight-badge-title">Founding Senior Partner</span>
+            </div>
+          </div>
+
+          <!-- Content Right -->
+          <div class="spotlight-content reveal reveal-delay-1">
+            <span class="eyebrow eyebrow-light">Leadership In Practice</span>
+            <h2>Built on Experience. Committed to Your Success.</h2>
+            <div class="divider-gold"></div>
+            <p class="lead-text lead-text-dark">
+              “Our mandate has remained constant since 1984: provide unwavering courtroom mastery, unmatched analytical depth, and absolute fiduciary dedication to the clients who entrust us with their most critical matters.”
+            </p>
+            <p style="color: #A3ADC0;">
+              Arthur Manor has argued landmark matters before the U.S. Courts of Appeals and state Supreme Courts, shaping corporate jurisprudence across complex financial instruments, antitrust, and multi-district disputes. Under his leadership, Manor & Schuster has cultivated a national reputation for intellectual firepower coupled with pragmatic business acumen.
+            </p>
+
+            <div class="spotlight-stats-row">
+              <div class="spotlight-stat">
+                <h4>350+</h4>
+                <p>Appellate & Trial Decisions</p>
+              </div>
+              <div class="spotlight-stat">
+                <h4>AV®</h4>
+                <p>Preeminent Peer Rating</p>
+              </div>
+              <div class="spotlight-stat">
+                <h4>40 Yrs</h4>
+                <p>Practicing at the Highest Tier</p>
+              </div>
+            </div>
+
+            <div>
+              <a href="about.html" class="btn btn-gold">
+                <span>View Full Partnership Biographies</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. PRACTICE AREAS PREVIEW -->
+    <section class="section section-cream" id="practice-preview">
+      <div class="container">
+        <div class="section-header text-center reveal">
+          <span class="eyebrow">Areas of Excellence</span>
+          <h2>Comprehensive Practice Capabilities</h2>
+          <div class="divider-gold center"></div>
+          <p class="lead-text">
+            Specialized legal disciplines delivered with cross-practice cohesion to serve commercial enterprises, financial institutions, and private principals.
+          </p>
+        </div>
+
+        <div class="practice-grid">
+          <!-- Card 1: Corporate Law -->
+          <a href="practice-areas.html" class="practice-card reveal">
+            <div class="practice-card-media">
+              <img src="law 2.jfif" alt="Corporate law skyscraper and transaction headquarters" class="practice-card-img" loading="lazy">
+              <div class="practice-card-overlay"></div>
+              <div class="practice-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M5 21V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16"/><path d="M9 9h1"/><path d="M9 13h1"/><path d="M9 17h1"/><path d="M14 9h1"/><path d="M14 13h1"/><path d="M14 17h1"/></svg>
+              </div>
+            </div>
+            <div class="practice-card-body">
+              <h3 class="practice-card-title">Corporate & M&A</h3>
+              <p class="practice-card-desc">
+                Strategic counsel on mergers, cross-border acquisitions, corporate governance, private equity structuring, and joint venture syndication.
+              </p>
+              <span class="practice-card-cta">
+                <span>Explore Discipline</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Card 2: Complex Litigation -->
+          <a href="practice-areas.html" class="practice-card reveal reveal-delay-1">
+            <div class="practice-card-media">
+              <img src="law 100.webp" alt="Scales of justice and gavel representing commercial litigation" class="practice-card-img" loading="lazy">
+              <div class="practice-card-overlay"></div>
+              <div class="practice-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.28 1.28L3 12l5.8 1.9a2 2 0 0 1 1.28 1.28L12 21l1.9-5.8a2 2 0 0 1 1.28-1.28L21 12l-5.8-1.9a2 2 0 0 1-1.28-1.28z"/><path d="M3 21h18"/></svg>
+              </div>
+            </div>
+            <div class="practice-card-body">
+              <h3 class="practice-card-title">Complex Litigation</h3>
+              <p class="practice-card-desc">
+                Tenacious representation across federal trials, multi-district class actions, contract breaches, shareholder derivative suits, and appeals.
+              </p>
+              <span class="practice-card-cta">
+                <span>Explore Discipline</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Card 3: Commercial Real Estate -->
+          <a href="practice-areas.html" class="practice-card reveal reveal-delay-2">
+            <div class="practice-card-media">
+              <img src="law 7.webp" alt="Neoclassical architectural structure and real estate development" class="practice-card-img" loading="lazy">
+              <div class="practice-card-overlay"></div>
+              <div class="practice-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+              </div>
+            </div>
+            <div class="practice-card-body">
+              <h3 class="practice-card-title">Commercial Real Estate</h3>
+              <p class="practice-card-desc">
+                Structuring trophy property acquisitions, mezzanine debt financing, zoning entitlements, commercial leasing, and urban development projects.
+              </p>
+              <span class="practice-card-cta">
+                <span>Explore Discipline</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
+
+          <!-- Card 4: Wealth & Trusts -->
+          <a href="practice-areas.html" class="practice-card reveal reveal-delay-3">
+            <div class="practice-card-media">
+              <img src="law400.webp" alt="Antique leather legal records and trust documents" class="practice-card-img" loading="lazy">
+              <div class="practice-card-overlay"></div>
+              <div class="practice-card-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10"/><path d="m9 12 2 2 4-4"/></svg>
+              </div>
+            </div>
+            <div class="practice-card-body">
+              <h3 class="practice-card-title">Private Wealth & Trusts</h3>
+              <p class="practice-card-desc">
+                Discreet asset protection, multi-generational family office advisory, wealth succession planning, and fiduciary dispute resolution.
+              </p>
+              <span class="practice-card-cta">
+                <span>Explore Discipline</span>
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- CALL TO ACTION BANNER -->
+    <section class="section cta-banner">
+      <div class="container">
+        <div class="cta-banner-content reveal">
+          <span class="eyebrow eyebrow-light">Confidential Case Evaluation</span>
+          <h2>Position Your Interests for Success.</h2>
+          <p>
+            Contact Manor & Schuster today to arrange an initial confidential briefing with our senior partners regarding your enterprise, litigation, or wealth advisory requirements.
+          </p>
+          <a href="contact.html" class="btn btn-gold">
+            <span>Initiate Consultation</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- SHARED FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Col 1: Brand & Bio -->
+        <div class="footer-brand">
+          <a href="index.html" class="logo">
+            <svg class="logo-monogram" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <circle cx="50" cy="50" r="47" stroke="#B89968" stroke-width="2.5"/>
+              <circle cx="50" cy="50" r="42" stroke="#B89968" stroke-width="1" stroke-opacity="0.4" stroke-dasharray="3 3"/>
+              <path d="M26 68V32L40 54L54 32V68" stroke="#F5F3EE" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M74 38C70 32 54 33 54 44C54 55 74 53 74 63C74 74 56 74 48 68" stroke="#B89968" stroke-width="3" stroke-linecap="round"/>
+              <circle cx="50" cy="50" r="2.5" fill="#B89968"/>
+            </svg>
+            <div class="logo-text-group">
+              <span class="logo-title">Manor & Schuster</span>
+              <span class="logo-tagline">Attorneys at Law</span>
+            </div>
+          </a>
+          <p class="footer-desc">
+            Bespoke counsel, unyielding integrity, and distinguished representation for corporate entities, financial institutions, and family offices worldwide.
+          </p>
+          <div class="footer-social-row">
+            <a href="#" class="footer-social-btn" aria-label="LinkedIn">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.46 10.9v8.37H9.2V10.9H6.46M7.83 6.45c-.88 0-1.6.72-1.6 1.6s.72 1.6 1.6 1.6 1.6-.72 1.6-1.6-.72-1.6-1.6-1.6z"/></svg>
+            </a>
+            <a href="#" class="footer-social-btn" aria-label="Twitter / X">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- Col 2: Navigation Links -->
+        <div>
+          <h4 class="footer-col-title">Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html">Home Overview</a></li>
+            <li><a href="about.html">Firm History & Leadership</a></li>
+            <li><a href="practice-areas.html">Practice Disciplines</a></li>
+            <li><a href="contact.html">Office Locations & Contact</a></li>
+            <li><a href="contact.html">Schedule Consultation</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 3: Practice Areas -->
+        <div>
+          <h4 class="footer-col-title">Practice Areas</h4>
+          <ul class="footer-links">
+            <li><a href="practice-areas.html">Corporate Governance & M&A</a></li>
+            <li><a href="practice-areas.html">Complex Commercial Litigation</a></li>
+            <li><a href="practice-areas.html">Commercial Real Estate</a></li>
+            <li><a href="practice-areas.html">Private Wealth Preservation</a></li>
+            <li><a href="practice-areas.html">White-Collar & Investigations</a></li>
+          </ul>
+        </div>
+
+        <!-- Col 4: Contact & Office -->
+        <div>
+          <h4 class="footer-col-title">Headquarters</h4>
+          <ul class="footer-contact-list">
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+              <span>540 Madison Avenue, 28th Fl<br>New York, NY 10022</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              <span>+1 (212) 555-0190</span>
+            </li>
+            <li>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+              <span>counsel@manorschuster.com</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Disclaimer & Copyright Bar -->
+      <div class="footer-bottom">
+        <div class="footer-bottom-inner">
+          <p>© 2026 Manor & Schuster LLP. All Rights Reserved. Attorney Advertising.</p>
+          <p>Prior results do not guarantee a similar outcome. Content is for informational purposes only and does not constitute formal legal counsel.</p>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
